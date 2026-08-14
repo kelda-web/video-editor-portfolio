@@ -1,0 +1,63 @@
+
+
+@import "tailwindcss";
+
+:root {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1d211d;
+  background: #eeeee8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #eeeee8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.font-editorial {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+
+.nav-link {
+  font-size: 13px;
+  color: #606a5b;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #263025;
+}
+
+.nav-link {
+  font-size: 13px;
+  color: #606a5b;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #263025;
+}
+
+.mobile-nav-link {
+  border-bottom: 1px solid rgba(100, 110, 95, 0.12);
+  padding: 15px 8px;
+  font-size: 14px;
+  color: #4f594b;
+  transition: all 0.3s ease;
+}
+
+.mobile-nav-link:hover {
+  padding-left: 14px;
+  color: #263025;
+}
